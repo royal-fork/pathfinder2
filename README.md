@@ -1,5 +1,5 @@
-live here->      https://ubiquitous-panda-7abf5c.netlify.app
+live here->      hhttps://bright-bavarois-c48129.netlify.app/
 
 
-![image](https://github.com/user-attachments/assets/3108861a-3cd8-49d5-8b94-fd1af12658ee)
+<img width="1670" height="861" alt="image" src="https://github.com/user-attachments/assets/24dbb908-20f5-4248-a6af-a7d9bca23f00" />
 
